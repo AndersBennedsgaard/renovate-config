@@ -3,6 +3,9 @@
   "extends": [
     "config:recommended"
   ],
+  "reviewers": [
+    "AndersBennedsgaard"
+  ],
   "dependencyDashboard": true,
   "nix": {
     "enabled": true
